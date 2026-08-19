@@ -1,0 +1,34 @@
+ Pokémon Watch - App para Wear OS
+
+1. Nombre del proyecto
+Pokémon Watch
+
+ 2. Nombre del alumno
+BRAYAN ADRIAN REJON MARIN
+CLAYREN ARREGOITA MAY
+JORGE PEREZ HEREDIA
+ANGELA GUADALUPE PEREZ ESPINOLA
+
+ 3. Descripción breve de la aplicación
+Aplicación para reloj inteligente (Wear OS) desarrollada en Android Studio. La aplicación permite visualizar Pokémon mediante una interfaz adaptada a pantallas redondas. Cuenta con un diseño personalizado con imágenes de Pokémon de fondo, muestra la hora en tiempo real e incluye un botón "ALEATORIO" (implementado en el código) para consultar la PokéAPI y obtener información de diferentes Pokémon de manera aleatoria.
+
+ 4. Tecnologías utilizadas
+- Lenguaje de programación: Kotlin
+Entorno de desarrollo: Android Studio (versión compatible con Wear OS)
+- Diseño de interfaz: XML y Jetpack Compose
+- Gestión de dependencias:** Gradle (build.gradle.kts)
+- Consumo de API: Retrofit y Coil (para carga de imágenes desde internet)
+
+5. API utilizada
+PokéAPI (https://pokeapi.co/)
+Se utiliza para obtener datos (nombre, ID, tipo e imagen) de Pokémon generados aleatoriamente. En la versión actual de la entrega, se incluye un modo de prueba con carga local de imágenes para garantizar el funcionamiento en el emulador.
+
+6. Instrucciones básicas para ejecutar el proyecto
+1. Descargar y descomprimir la carpeta del proyecto (PokemonWatch.zip).
+2. Abrir Android Studio.
+3. Seleccionar "Open" y buscar la carpeta descomprimida del proyecto.
+4. Esperar a que Android Studio sincronice los archivos de Gradle (Sync).
+5. Crear un emulador de Wear OS o conectar un reloj inteligente físico.
+6. Seleccionar el dispositivo y dar clic en el botón verde "Run" (▶️) para ejecutar la aplicación.
+7. Si el reloj muestra la pantalla de inicio, deslizar hacia arriba y seleccionar la app "PokemonWatch".
+
